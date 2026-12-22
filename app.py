@@ -15,8 +15,8 @@ class_names = [
     'Hız sınırı 70 km/s',
     'Hız sınırı 80 km/s',
     '80 km/s hız sınırı sonu',
-    'Hız sınırı 100 km/s',
-    'Hız sınırı 120 km/s',
+    'Hız sınırı 100 km/sa',
+    'Hız sınırı 120 km/sa',
     'Sollamak yasaktır',
     '3,5 ton üzeri araçlar için sollama yasağı',
     'Tali yol kavşağı',
@@ -57,7 +57,10 @@ st.title('🚦 Alman Trafik İşaretleri Tanıma')
 st.write('Trafik tabelası görselinizi yükleyiniz.')
 
 file = st.file_uploader('Resim yükle',type=['jpg','jpeg','png'])
-
+if file is None:
+    st.write('Örnek Tahmin Sonuçları')
+    st.image('Streamlit_Testleri.png')
+    
 if file is not None:
     img = Image.open(file).convert('RGB')
     st.image(img,width=300)
