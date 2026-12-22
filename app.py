@@ -1,4 +1,3 @@
-
 import streamlit as st
 import numpy as np
 import cv2
@@ -8,13 +7,13 @@ from tensorflow.keras.models import load_model
 model = load_model('traffic_sign_model.keras')
 
 class_names = [
-    'Hız sınırı 20 km/s',
-    'Hız sınırı 30 km/s',
-    'Hız sınırı 50 km/s',
-    'Hız sınırı 60 km/s',
-    'Hız sınırı 70 km/s',
-    'Hız sınırı 80 km/s',
-    '80 km/s hız sınırı sonu',
+    'Hız sınırı 20 km/sa',
+    'Hız sınırı 30 km/sa',
+    'Hız sınırı 50 km/sa',
+    'Hız sınırı 60 km/sa',
+    'Hız sınırı 70 km/sa',
+    'Hız sınırı 80 km/sa',
+    '80 km/sa hız sınırı sonu',
     'Hız sınırı 100 km/sa',
     'Hız sınırı 120 km/sa',
     'Sollamak yasaktır',
